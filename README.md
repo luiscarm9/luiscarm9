@@ -25,12 +25,12 @@
 
 ### About Me
 
-I am a **Postdoctoral Researcher** in the **AI-PREDICT** project at the **Department of Stem Cell Biology, University Hospital Erlangen** (Germany), developing multimodal deep learning frameworks to predict IBD–PD comorbidity progression.
+I am a **Postdoctoral Researcher & Guest Researcher** at **University Hospital Erlangen (Department of Stem Cell Biology)** and the **[Pattern Recognition Lab, FAU Erlangen-Nürnberg](https://lme.tf.fau.de/)**, working on the BMFTR-funded **AI-PREDICT** project (`01ZU2502`) to integrate whole-slide histology, **10x Genomics Xenium spatial transcriptomics**, multi-omics, and clinical data for IBD–PD comorbidity progression.
 
-- **Research Focus:** Computational pathology, whole-slide imaging (WSI), graph neural networks (GNNs), pathology foundation models, diffusion models, and multimodal clinical/omics integration.
-- **PhD (Dr.-Ing., 2026):** *Interconnected Pathology: A Graph-Based Framework for Analyzing Multimodal Histopathology Samples* — [Pattern Recognition Lab, FAU Erlangen-Nürnberg](https://lme.tf.fau.de/), supervised by Prof. Andreas Maier ([OPEN FAU](https://open.fau.de/handle/openfau/40227) · [DOI](https://doi.org/10.25593/open-fau-3200)).
-- **Awards:** **1st Place — MICCAI 2025 BraTS Pathology Challenge** (Task 10: glioma histologic landscape classification).
-- **Industry:** Former Senior ML Scientist at Mira Vision Microscopy (2024–2026).
+- **Research Focus:** Computational pathology, spatial transcriptomics (10x Xenium) & multiplexed proteomics (MELC), pathology foundation models & parameter-efficient block expansion, graph neural networks (GNNs), and diffusion models.
+- **PhD (Dr.-Ing., 2026):** *Interconnected Pathology: A Graph-Based Framework for Analyzing Multimodal Histopathology Samples* — Pattern Recognition Lab, FAU Erlangen-Nürnberg, supervised by Prof. Andreas Maier ([OPEN FAU](https://open.fau.de/handle/openfau/40227) · [DOI](https://doi.org/10.25593/open-fau-3200)).
+- **Awards:** **Top-Ranking Method — MICCAI 2026 BraTS-Path Challenge** (H-optimus-1 block expansion, macro-F1 `0.550 → 0.752`) · **1st Place — MICCAI 2025 BraTS Pathology Challenge** (Springer LNCS 16377).
+- **Industry:** Former Senior ML Scientist at MIRA Vision GmbH (2024–2026).
 
 ---
 
@@ -67,9 +67,10 @@ I am a **Postdoctoral Researcher** in the **AI-PREDICT** project at the **Depart
 
 ### Selected Recent Publications
 
+- **2026 · MICCAI 2026 Workshops & Challenges (BraTS-Path Top-Ranking)** — *Beyond frozen features: block expansion of pathology foundation models for glioblastoma sub-region classification* (M. Mayr, **L. C. Rivera Monroy**, et al.)
 - **2026 · MICCAI Doctoral Symposium (LNCS)** — *Interconnected Pathology: A Graph-Based Framework for Analyzing Multimodal Histopathology* ([DOI](https://doi.org/10.1007/978-3-032-25244-9_13) · [Thesis](https://open.fau.de/handle/openfau/40227))
 - **2026 · Virchows Archiv** — *Vision transformer-based diagnosis of psoriasis and eczema in whole-slide histology* ([DOI](https://link.springer.com/article/10.1007/s00428-026-04445-x) · [Code](https://github.com/luiscarm9/wsi-psoriasis-eczema-vit))
-- **2025 · MICCAI BraTS Pathology (LNCS, 1st Place)** — *Patch-Level Brain Tumor Sub-region Classification Using Foundation Models Under Long-Tailed Data Distributions* ([DOI](https://link.springer.com/chapter/10.1007/978-3-032-16370-7_19) · [Code](https://github.com/luiscarm9/BRATS_2025_Pathology_LME))
+- **2026 · MICCAI 2025 BraTS Pathology (Springer LNCS 16377, 1st Place)** — *Patch-Level Brain Tumor Sub-region Classification Using Foundation Models Under Long-Tailed Data Distributions* ([DOI](https://link.springer.com/chapter/10.1007/978-3-032-16370-7_19) · [Code](https://github.com/luiscarm9/BRATS_2025_Pathology_LME))
 - **2025 · ISMRM** — *Graph-Aided Diffusion Models for Precision Segmentation of Challenging Tumor Areas in MRI* ([DOI](https://doi.org/10.58530/2025/3977))
 - **2025 · IJCARS** — *Graph neural networks in multi-stained pathological imaging: extended comparative analysis of radiomic features* ([DOI](https://link.springer.com/article/10.1007/s11548-024-03277-x))
 
